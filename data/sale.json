@@ -21,7 +21,7 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-11-27",
+  "checkedAt": "2026-11-28",
   "items": [
     {
       "asin": "B0D5D4HLWW",
@@ -38,6 +38,11 @@
       "pr": false,
       "posts": [
         {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
+        {
           "id": "desk-tour-08tatami-2026",
           "title": "0.8畳を侮るなかれ",
           "postedDate": "2026-11-09"
@@ -46,7 +51,7 @@
     },
     {
       "asin": "B0CP7XGGQB",
-      "name": "HUAWEI FreeClip",
+      "name": "HUAWEI FreeClip（ブラック）",
       "brand": "HUAWEI",
       "category": "オーディオ",
       "image": "https://m.media-amazon.com/images/I/71pi+NGaXFL._AC_SX679_.jpg",
@@ -58,6 +63,11 @@
       "badge": "ブラックフライデー先行セール",
       "pr": false,
       "posts": [
+        {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
         {
           "id": "stylish-headphones-earphones-9",
           "title": "ヘッドホン、音だけで選ぶのはもったいない？",
@@ -92,8 +102,13 @@
       "baseLabel": "参考価格",
       "off": 50,
       "badge": "ブラックフライデー先行セール",
-      "pr": true,
+      "pr": false,
       "posts": [
+        {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
         {
           "id": "ecovacs-winbot-window-cleaning",
           "title": "今年の大掃除、窓はもうやらない。",
@@ -129,7 +144,7 @@
     },
     {
       "asin": "B0DT4PHGV5",
-      "name": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル)",
+      "name": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル)（シルバー）",
       "brand": "Anker",
       "category": "PC・周辺機器",
       "image": "https://m.media-amazon.com/images/I/61keLUdQSCL._AC_SX679_.jpg",
@@ -141,6 +156,11 @@
       "badge": "ブラックフライデー先行セール",
       "pr": false,
       "posts": [
+        {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
         {
           "id": "anker-powerbank-25000",
           "title": "1年以上愛用しているモバイルバッテリー",
@@ -176,6 +196,27 @@
           "id": "ugreen-nexode-pro-65w",
           "title": "UGREEN 薄型65W充電器",
           "postedDate": "2024-08-11"
+        }
+      ]
+    },
+    {
+      "asin": "B0C3GTMX5M",
+      "name": "Ugreen モバイルバッテリー",
+      "brand": "Ugreen",
+      "category": "PC・周辺機器",
+      "image": "https://m.media-amazon.com/images/I/514bgqH8f8L._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0C3GTMX5M?tag=simplesuna-22",
+      "salePrice": 6306,
+      "basePrice": 9999,
+      "baseLabel": "参考価格",
+      "off": 37,
+      "badge": "ブラックフライデー先行セール",
+      "pr": false,
+      "posts": [
+        {
+          "id": "ugreen-power-bank",
+          "title": "音ありでどうぞっ",
+          "postedDate": "2025-01-14"
         }
       ]
     },
@@ -306,7 +347,7 @@
     },
     {
       "asin": "B0FGDB3M7S",
-      "name": "Marshall ACTON III Midnight Blue",
+      "name": "Marshall ACTON III（ミッドナイトブルー）",
       "brand": "Marshall",
       "category": "オーディオ",
       "image": "https://m.media-amazon.com/images/I/81yCHy-DHiL._AC_SX679_.jpg",
@@ -316,8 +357,13 @@
       "baseLabel": "参考価格",
       "off": 35,
       "badge": "ブラックフライデー先行セール",
-      "pr": true,
+      "pr": false,
       "posts": [
+        {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
         {
           "id": "marshall-acton3-midnight-blue",
           "title": "夜に音楽を聴きたくなる",
@@ -749,7 +795,7 @@
     },
     {
       "asin": "B0F66XD5LF",
-      "name": "Nothing Headphone (1)",
+      "name": "Nothing Headphone (1)（ホワイト）",
       "brand": "Nothing",
       "category": "オーディオ",
       "image": "https://m.media-amazon.com/images/I/51Da0+A4cOL._AC_SX679_.jpg",
@@ -761,6 +807,11 @@
       "badge": "厳選目玉商品",
       "pr": false,
       "posts": [
+        {
+          "id": "amazon-black-friday-2026-discount-7",
+          "title": "待って、73%オフはエグい……",
+          "postedDate": "2026-11-27"
+        },
         {
           "id": "stylish-headphones-earphones-9",
           "title": "ヘッドホン、音だけで選ぶのはもったいない？",
@@ -810,32 +861,6 @@
           "id": "favorite-earphones-headphones",
           "title": "イヤホン横取り界隈です",
           "postedDate": "2025-08-11"
-        }
-      ]
-    },
-    {
-      "asin": "B0FLYDJHB4",
-      "name": "Ray-Ban Meta Wayfarer (Gen 2) マットブラック / クリア",
-      "brand": "Ray-Ban Meta",
-      "category": "ウェアラブル",
-      "image": "https://m.media-amazon.com/images/I/51YGHoZOjfL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0FLYDJHB4?tag=simplesuna-22",
-      "salePrice": 55275,
-      "basePrice": 73700,
-      "baseLabel": "参考価格",
-      "off": 25,
-      "badge": "ブラックフライデー先行セール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "raybanmeta-complaints",
-          "title": "RayBan Meta 正直ココがイケてません",
-          "postedDate": "2026-10-13"
-        },
-        {
-          "id": "bag-starbucks-iku",
-          "title": "スタバに行く時のカバンの中身",
-          "postedDate": "2026-10-11"
         }
       ]
     },
@@ -961,6 +986,42 @@
           "id": "apple-event-2024-05-ipad",
           "title": "買う前に絶対読んで",
           "postedDate": "2024-05-08"
+        }
+      ]
+    },
+    {
+      "asin": "B0002E4Z8M",
+      "name": "SHURE SM7B",
+      "brand": "SHURE",
+      "category": "PC・周辺機器",
+      "image": "https://m.media-amazon.com/images/I/51y0K3FHa4L._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0002E4Z8M?tag=simplesuna-22",
+      "salePrice": 51750,
+      "basePrice": 68310,
+      "baseLabel": "参考価格",
+      "off": 24,
+      "badge": "ブラックフライデー先行セール",
+      "pr": false,
+      "posts": [
+        {
+          "id": "desk-tour-08tatami-2026",
+          "title": "0.8畳を侮るなかれ",
+          "postedDate": "2026-11-09"
+        },
+        {
+          "id": "best5-first-half-2025",
+          "title": "予想できた？",
+          "postedDate": "2025-08-09"
+        },
+        {
+          "id": "desk-tour-08tatami",
+          "title": "極狭の秘密基地",
+          "postedDate": "2025-07-21"
+        },
+        {
+          "id": "shure-sm7b-mvx2u",
+          "title": "私はイケボになりたい…",
+          "postedDate": "2025-01-10"
         }
       ]
     },
@@ -1111,42 +1172,6 @@
           "id": "bought-good-2024-08",
           "title": "8月に買って良かったもの",
           "postedDate": "2024-09-16"
-        }
-      ]
-    },
-    {
-      "asin": "B0002E4Z8M",
-      "name": "SHURE SM7B",
-      "brand": "SHURE",
-      "category": "PC・周辺機器",
-      "image": "https://m.media-amazon.com/images/I/51y0K3FHa4L._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0002E4Z8M?tag=simplesuna-22",
-      "salePrice": 51750,
-      "basePrice": 66330,
-      "baseLabel": "参考価格",
-      "off": 22,
-      "badge": "ブラックフライデー先行セール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "desk-tour-08tatami-2026",
-          "title": "0.8畳を侮るなかれ",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "id": "best5-first-half-2025",
-          "title": "予想できた？",
-          "postedDate": "2025-08-09"
-        },
-        {
-          "id": "desk-tour-08tatami",
-          "title": "極狭の秘密基地",
-          "postedDate": "2025-07-21"
-        },
-        {
-          "id": "shure-sm7b-mvx2u",
-          "title": "私はイケボになりたい…",
-          "postedDate": "2025-01-10"
         }
       ]
     },
@@ -1851,6 +1876,27 @@
           "id": "best-buy-5-2025-02",
           "title": "散財人生",
           "postedDate": "2025-03-02"
+        }
+      ]
+    },
+    {
+      "asin": "B0HKJ9WXXS",
+      "name": "Insta360 Mic（送信機1台＋受信機1台）",
+      "brand": "Insta360",
+      "category": "カメラ・映像",
+      "image": "https://m.media-amazon.com/images/I/61WCD8CvqtL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0HKJ9WXXS?tag=simplesuna-22",
+      "salePrice": 22900,
+      "basePrice": 25500,
+      "baseLabel": "過去価格",
+      "off": 10,
+      "badge": "ブラックフライデー先行セール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "insta360-mic",
+          "title": "マイク、音だけで選ぶ時代じゃないんよ",
+          "postedDate": "2026-11-27"
         }
       ]
     },

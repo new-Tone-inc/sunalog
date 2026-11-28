@@ -35,7 +35,13 @@
         "imageSource": "amazon"
       }
     ],
-    "itemsSource": "手動で追加（2026-11-28・すなお依頼。PR投稿）"
+    "itemsSource": "手動で追加（2026-11-28・すなお依頼。PR投稿）",
+    "stats": {
+      "likes": 16,
+      "saves": 1,
+      "comments": 1,
+      "asOf": "2026-11-28"
+    }
   },
   {
     "id": "insta360-mic",
@@ -75,10 +81,141 @@
     ],
     "itemsSource": "自動更新（2026-11-27）",
     "stats": {
-      "likes": 11,
-      "saves": 1,
+      "likes": 69,
+      "saves": 5,
       "comments": 1,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
+    }
+  },
+  {
+    "id": "amazon-black-friday-2026-discount-7",
+    "title": "待って、73%オフはエグい……",
+    "status": "posted",
+    "postedDate": "2026-11-27",
+    "dateSource": "instagram",
+    "instagramUrl": "https://www.instagram.com/reel/DgO0D2QBWcP/",
+    "youtubeUrl": null,
+    "cover": "amazon-black-friday-2026-discount-7.jpg",
+    "hook": "待って、73%オフはエグい……🥹",
+    "caption": "待って、73%オフはエグい……🥹\n\n年間300万円Amazonに使う僕が、\nこれまでInstagramで紹介したものの中から、\nブラックフライデーで割引率がえぐい7つを選んでみた！\n\n【割引率えぐい7つ】\n※価格は2026年11月27日時点のAmazon（変わる場合があります）\n① Belkin Qi2 3in1 ワイヤレス充電スタンド（ブラック）：7,572円（-73%・参考価格 27,870円）\n② HUAWEI FreeClip（ブラック）：11,443円（-59%・参考価格 27,800円）\n③ ECOVACS WINBOT mini 2：24,800円（-50%・参考価格 49,800円）\n④ Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル)（シルバー）：10,790円（-40%・参考価格 17,990円）\n⑤ Marshall ACTON III（ミッドナイトブルー）：29,980円（-35%・参考価格 45,980円）\n⑥ Nothing Headphone (1)（ホワイト）：29,800円（-25%・参考価格 39,800円）\n⑦ Ray-Ban Meta Wayfarer (Gen 2)（マットブラック / クリア）：55,275円（-25%・参考価格 73,700円）\n\n【セール期間】\n先行セール：11/27（金）〜11/29（日）\n本セール：11/30（月）〜12/7（月）\n\nInstagramのプロフィールのリンクから、\nこれまで紹介したもののうちセール対象の商品だけを並べてるので、ぜひチェックしてみて！\n\n※③は、以前ECOVACSからの提供（PR）で紹介した製品です\n※プロフィールのリンク先には、Amazonなどの広告リンクが含まれます\n\nしたっけね〜👋\n\n#ブラックフライデー  #Amazonセール #ガジェット #ガジェット好き #買ってよかった",
+    "hashtags": [
+      "#ブラックフライデー",
+      "#Amazonセール",
+      "#ガジェット",
+      "#ガジェット好き",
+      "#買ってよかった"
+    ],
+    "category": "その他",
+    "pr": false,
+    "items": [
+      {
+        "name": "Belkin Qi2 3in1 ワイヤレス充電スタンド（ブラック）",
+        "brand": "Belkin",
+        "price": "7,572円（Amazonブラックフライデー先行セール価格・-73%・参考価格 27,870円・2026年11月27日時点）",
+        "officialUrl": null,
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0D5D4HLWW?tag=simplesuna-22",
+          "rakuten": null,
+          "official": null
+        },
+        "image": "https://m.media-amazon.com/images/I/51bujqYY2KL._AC_SX679_.jpg",
+        "imageSource": "amazon"
+      },
+      {
+        "name": "HUAWEI FreeClip（ブラック）",
+        "brand": "HUAWEI",
+        "price": "11,443円（Amazonブラックフライデー先行セール価格・-59%・参考価格 27,800円・2026年11月27日時点）",
+        "officialUrl": null,
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0CP7XGGQB?tag=simplesuna-22",
+          "rakuten": null,
+          "official": null
+        },
+        "image": "https://shop.r10s.jp/huawei-official/cabinet/10545437/11679298/11679300/fc1-idblack.jpg?_ex=300x300",
+        "imageSource": "rakuten"
+      },
+      {
+        "name": "ECOVACS WINBOT mini 2",
+        "brand": "ECOVACS",
+        "price": "24,800円（Amazonブラックフライデー価格・-50%・参考価格 49,800円・2026年11月27日時点）",
+        "officialUrl": null,
+        "note": "以前ECOVACSからの提供（PR）で紹介した製品。リンクは前回の紹介と同じ",
+        "links": {
+          "amazon": "https://ecovacs.band/a0017d",
+          "rakuten": null,
+          "official": null
+        },
+        "image": "https://m.media-amazon.com/images/I/61diSaj7ttL._AC_SX679_.jpg",
+        "imageSource": "amazon"
+      },
+      {
+        "name": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル)（シルバー）",
+        "brand": "Anker",
+        "price": "10,790円（Amazonブラックフライデー先行セール価格・-40%・参考価格 17,990円・2026年11月27日時点）",
+        "officialUrl": "https://www.ankerjapan.com/products/a1695",
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0DT4PHGV5?tag=simplesuna-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38aa89e0.03177640.38aa89e1.454ff307/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1695%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": null
+        },
+        "key": "anker-powerbank-25000",
+        "image": "https://shop.r10s.jp/anker/cabinet/tmb/a1/a1695_normal.jpg?_ex=300x300",
+        "imageSource": "rakuten"
+      },
+      {
+        "name": "Marshall ACTON III（ミッドナイトブルー）",
+        "brand": "Marshall",
+        "price": "29,980円（Amazonブラックフライデー価格・-35%・参考価格 45,980円・2026年11月27日時点）",
+        "officialUrl": null,
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0FGDB3M7S?tag=simplesuna-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38aa89e0.03177640.38aa89e1.454ff307/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarks%2Fmarshall-acton3btmb-a%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": null
+        },
+        "image": "https://shop.r10s.jp/marks/cabinet/item-robotnew2/acton3btmb-a.jpg?_ex=300x300",
+        "imageSource": "rakuten"
+      },
+      {
+        "name": "Nothing Headphone (1)（ホワイト）",
+        "brand": "Nothing",
+        "price": "29,800円（Amazonブラックフライデー価格・-25%・参考価格 39,800円・2026年11月27日時点）",
+        "officialUrl": "https://jp.nothing.tech/products/headphone-1",
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0F66XD5LF?tag=simplesuna-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38aa89e0.03177640.38aa89e1.454ff307/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnothingagent%2Fnothing_headphone1%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://jp.nothing.tech/products/headphone-1"
+        },
+        "key": "nothing-headphone-1",
+        "image": "https://shop.r10s.jp/nothingagent/cabinet/12371301/headphone1_main_v2_2.jpg?_ex=300x300",
+        "imageSource": "rakuten"
+      },
+      {
+        "name": "Ray-Ban Meta Wayfarer (Gen 2)（マットブラック / クリア）",
+        "brand": "Ray-Ban",
+        "price": "55,275円（Amazonブラックフライデー価格・-25%・参考価格 73,700円・2026年11月27日時点）",
+        "officialUrl": null,
+        "note": null,
+        "links": {
+          "amazon": "https://www.amazon.co.jp/dp/B0FLYDJHB4?tag=simplesuna-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38aa89e0.03177640.38aa89e1.454ff307/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fglassmania%2Frayban-meta-sg%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": null
+        },
+        "key": "rayban-meta-gen2",
+        "image": "https://shop.r10s.jp/glassmania/cabinet/00804161/meta/rw4011601s87_0.jpg?_ex=300x300",
+        "imageSource": "rakuten"
+      }
+    ],
+    "itemsSource": "自動更新（2026-11-28）",
+    "stats": {
+      "likes": 96,
+      "saves": 71,
+      "comments": 1,
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -133,10 +270,10 @@
     ],
     "itemsSource": "手動で追加（2026-11-26・すなお依頼。プロモーション案件）",
     "stats": {
-      "likes": 37,
+      "likes": 38,
       "saves": 11,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -177,10 +314,10 @@
     ],
     "itemsSource": "自動更新（2026-11-25）",
     "stats": {
-      "likes": 120,
-      "saves": 14,
+      "likes": 121,
+      "saves": 15,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -221,10 +358,10 @@
     ],
     "itemsSource": "自動更新（2026-11-24）",
     "stats": {
-      "likes": 48,
-      "saves": 44,
+      "likes": 49,
+      "saves": 45,
       "comments": 2,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -266,7 +403,7 @@
       "likes": 28,
       "saves": 3,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -310,7 +447,7 @@
       "likes": 40,
       "saves": 11,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -465,10 +602,10 @@
     ],
     "itemsSource": "自動更新（2026-11-21）",
     "stats": {
-      "likes": 34,
-      "saves": 12,
+      "likes": 35,
+      "saves": 13,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -510,7 +647,7 @@
       "likes": 52,
       "saves": 8,
       "comments": 4,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -554,7 +691,7 @@
       "likes": 46,
       "saves": 1,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -609,10 +746,10 @@
     ],
     "itemsSource": "自動更新（2026-11-18）",
     "stats": {
-      "likes": 251,
+      "likes": 252,
       "saves": 20,
       "comments": 7,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -709,10 +846,10 @@
     ],
     "itemsSource": "自動更新（2026-11-16）",
     "stats": {
-      "likes": 70,
+      "likes": 71,
       "saves": 34,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -783,10 +920,10 @@
     ],
     "itemsSource": "自動更新（2026-11-15）",
     "stats": {
-      "likes": 139,
+      "likes": 141,
       "saves": 35,
       "comments": 6,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -913,10 +1050,10 @@
     ],
     "itemsSource": "自動更新（2026-11-14）",
     "stats": {
-      "likes": 132,
+      "likes": 133,
       "saves": 88,
       "comments": 6,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -961,7 +1098,7 @@
       "likes": 64,
       "saves": 9,
       "comments": 6,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1034,7 +1171,7 @@
       "likes": 62,
       "saves": 23,
       "comments": 1,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1131,10 +1268,10 @@
     ],
     "itemsSource": "自動更新（2026-11-11）",
     "stats": {
-      "likes": 67,
-      "saves": 8,
+      "likes": 68,
+      "saves": 9,
       "comments": 1,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1179,7 +1316,7 @@
       "likes": 77,
       "saves": 31,
       "comments": 4,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1408,10 +1545,10 @@
     ],
     "itemsSource": "自動更新（2026-11-09）",
     "stats": {
-      "likes": 200,
+      "likes": 201,
       "saves": 136,
       "comments": 4,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1455,7 +1592,7 @@
       "likes": 40,
       "saves": 5,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1530,7 +1667,7 @@
       "likes": 132,
       "saves": 7,
       "comments": 1,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1604,7 +1741,7 @@
       "likes": 67,
       "saves": 48,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1677,7 +1814,7 @@
       "likes": 77,
       "saves": 16,
       "comments": 10,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1721,7 +1858,7 @@
       "likes": 75,
       "saves": 25,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1766,7 +1903,7 @@
       "likes": 92,
       "saves": 31,
       "comments": 10,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -1825,7 +1962,7 @@
       "likes": 41,
       "saves": 12,
       "comments": 0,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -2017,7 +2154,7 @@
       "likes": 142,
       "saves": 65,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -2116,10 +2253,10 @@
     ],
     "itemsSource": "新しい投稿の本文から（自動更新 2026-11-03）",
     "stats": {
-      "likes": 189,
-      "saves": 48,
+      "likes": 192,
+      "saves": 50,
       "comments": 59,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -2160,10 +2297,10 @@
     "pr": false,
     "itemsSource": "新しい投稿（自動更新 2026-11-01）",
     "stats": {
-      "likes": 725,
-      "saves": 105,
+      "likes": 729,
+      "saves": 107,
       "comments": 5,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -2232,10 +2369,10 @@
     ],
     "itemsSource": "自動更新（2026-10-31）",
     "stats": {
-      "likes": 58,
+      "likes": 59,
       "saves": 41,
       "comments": 3,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
@@ -2279,7 +2416,7 @@
       "likes": 179,
       "saves": 31,
       "comments": 4,
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     }
   },
   {
