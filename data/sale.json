@@ -21,7 +21,7 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-29",
   "items": [
     {
       "asin": "B0D5D4HLWW",
@@ -1043,32 +1043,6 @@
           "id": "elgato-neo-3items",
           "title": "Elgato Neoシリーズ3つ",
           "postedDate": "2024-07-07"
-        }
-      ]
-    },
-    {
-      "asin": "B087JKDD4M",
-      "name": "Anker PowerExpand Elite 13-in-1",
-      "brand": "Anker",
-      "category": "PC・周辺機器",
-      "image": "https://m.media-amazon.com/images/I/71jzuOv6-pL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B087JKDD4M?tag=simplesuna-22",
-      "salePrice": 28413,
-      "basePrice": 36990,
-      "baseLabel": "参考価格",
-      "off": 23,
-      "badge": "ブラックフライデー先行セール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "desk-tour-08tatami-2026",
-          "title": "0.8畳を侮るなかれ",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "id": "desk-tour-08tatami",
-          "title": "極狭の秘密基地",
-          "postedDate": "2025-07-21"
         }
       ]
     },
