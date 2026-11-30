@@ -19,6 +19,11 @@ window.SUNALOG_CONFIG = {
   // id: data/videos.json の投稿ID / note: 見出しの下に出す一言（無くてもよい） / cta: 追加のリンクボタン（無くてもよい）
   featured: [
     {
+      id: "eastforce-alien-chair-pro2",
+      until: "2026-12-12",
+      note: "欲しい機能が全部入りのオフィスチェア「エイリアンチェアPro2.0」",
+    },
+    {
       id: "saunanova-recovery-wear-yoin",
       until: "2026-12-11",
       note: "サウナブランドのリカバリーウェア「Recovery Wear YOIN」",
