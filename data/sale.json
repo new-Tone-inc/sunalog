@@ -21,7 +21,7 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "items": [
     {
       "asin": "B0D5D4HLWW",
@@ -34,7 +34,7 @@
       "basePrice": 27870,
       "baseLabel": "参考価格",
       "off": 73,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -50,47 +50,6 @@
       ]
     },
     {
-      "asin": "B0CP7XGGQB",
-      "name": "HUAWEI FreeClip（ブラック）",
-      "brand": "HUAWEI",
-      "category": "オーディオ",
-      "image": "https://m.media-amazon.com/images/I/71pi+NGaXFL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0CP7XGGQB?tag=simplesuna-22",
-      "salePrice": 11443,
-      "basePrice": 27800,
-      "baseLabel": "参考価格",
-      "off": 59,
-      "badge": "ブラックフライデー先行セール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "amazon-black-friday-2026-discount-7",
-          "title": "待って、73%オフはエグい……",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "id": "stylish-headphones-earphones-9",
-          "title": "ヘッドホン、音だけで選ぶのはもったいない？",
-          "postedDate": "2026-11-20"
-        },
-        {
-          "id": "bag-contents-jozankei",
-          "title": "平日の贅沢を極めました……",
-          "postedDate": "2026-05-17"
-        },
-        {
-          "id": "bag-contents-no-holiday",
-          "title": "休日という概念はないけど……",
-          "postedDate": "2026-05-14"
-        },
-        {
-          "id": "best-buy-2024-top7",
-          "title": "2024年神7はコイツらだっ",
-          "postedDate": "2024-12-31"
-        }
-      ]
-    },
-    {
       "asin": "B0GVDKNGQB",
       "name": "ECOVACS WINBOT mini 2",
       "brand": "ECOVACS",
@@ -101,7 +60,7 @@
       "basePrice": 49800,
       "baseLabel": "参考価格",
       "off": 50,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -127,7 +86,7 @@
       "basePrice": 70400,
       "baseLabel": "参考価格",
       "off": 43,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -153,7 +112,7 @@
       "basePrice": 17990,
       "baseLabel": "参考価格",
       "off": 40,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -189,7 +148,7 @@
       "basePrice": 7580,
       "baseLabel": "参考価格",
       "off": 39,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -210,7 +169,7 @@
       "basePrice": 9999,
       "baseLabel": "参考価格",
       "off": 37,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -231,7 +190,7 @@
       "basePrice": 15800,
       "baseLabel": "参考価格",
       "off": 37,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -252,7 +211,7 @@
       "basePrice": 12541,
       "baseLabel": "過去価格",
       "off": 36,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -273,7 +232,7 @@
       "basePrice": 12980,
       "baseLabel": "参考価格",
       "off": 35,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -294,7 +253,7 @@
       "basePrice": 16990,
       "baseLabel": "参考価格",
       "off": 35,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -315,7 +274,7 @@
       "basePrice": 19800,
       "baseLabel": "参考価格",
       "off": 35,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -356,7 +315,7 @@
       "basePrice": 45980,
       "baseLabel": "参考価格",
       "off": 35,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -382,7 +341,7 @@
       "basePrice": 10560,
       "baseLabel": "参考価格",
       "off": 33,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -408,7 +367,7 @@
       "basePrice": 14990,
       "baseLabel": "参考価格",
       "off": 33,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -429,7 +388,7 @@
       "basePrice": 3499,
       "baseLabel": "参考価格",
       "off": 32,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -455,7 +414,7 @@
       "basePrice": 64980,
       "baseLabel": "参考価格",
       "off": 32,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -476,7 +435,7 @@
       "basePrice": 6999,
       "baseLabel": "参考価格",
       "off": 30,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -497,7 +456,7 @@
       "basePrice": 7980,
       "baseLabel": "参考価格",
       "off": 30,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -539,7 +498,7 @@
       "basePrice": 67800,
       "baseLabel": "過去価格",
       "off": 30,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -560,7 +519,7 @@
       "basePrice": 3799,
       "baseLabel": "参考価格",
       "off": 29,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -581,7 +540,7 @@
       "basePrice": 27800,
       "baseLabel": "参考価格",
       "off": 29,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -602,7 +561,7 @@
       "basePrice": 7700,
       "baseLabel": "参考価格",
       "off": 28,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -623,7 +582,7 @@
       "basePrice": 3499,
       "baseLabel": "参考価格",
       "off": 27,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -669,7 +628,7 @@
       "basePrice": 4990,
       "baseLabel": "参考価格",
       "off": 27,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -700,7 +659,7 @@
       "basePrice": 5500,
       "baseLabel": "参考価格",
       "off": 27,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -747,7 +706,7 @@
       "basePrice": 64880,
       "baseLabel": "参考価格",
       "off": 26,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -773,7 +732,7 @@
       "basePrice": 9990,
       "baseLabel": "参考価格",
       "off": 25,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -794,77 +753,6 @@
       ]
     },
     {
-      "asin": "B0F66XD5LF",
-      "name": "Nothing Headphone (1)（ホワイト）",
-      "brand": "Nothing",
-      "category": "オーディオ",
-      "image": "https://m.media-amazon.com/images/I/51Da0+A4cOL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0F66XD5LF?tag=simplesuna-22",
-      "salePrice": 29800,
-      "basePrice": 39800,
-      "baseLabel": "参考価格",
-      "off": 25,
-      "badge": "厳選目玉商品",
-      "pr": false,
-      "posts": [
-        {
-          "id": "amazon-black-friday-2026-discount-7",
-          "title": "待って、73%オフはエグい……",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "id": "stylish-headphones-earphones-9",
-          "title": "ヘッドホン、音だけで選ぶのはもったいない？",
-          "postedDate": "2026-11-20"
-        },
-        {
-          "id": "gbasp-headphone-adapter",
-          "title": "GBA SP唯一の欠点…",
-          "postedDate": "2026-11-15"
-        },
-        {
-          "id": "bag-starbucks-komoru",
-          "title": "スタバに籠る時のカバンの中身",
-          "postedDate": "2026-10-20"
-        },
-        {
-          "id": "bag-starbucks-iku",
-          "title": "スタバに行く時のカバンの中身",
-          "postedDate": "2026-10-11"
-        },
-        {
-          "id": "nothing-prime-day-2026",
-          "title": "Nothing最高！",
-          "postedDate": "2026-07-09"
-        },
-        {
-          "id": "bag-contents-weekday",
-          "title": "フリーランスの平日ってこんな感じ？",
-          "postedDate": "2026-05-23"
-        },
-        {
-          "id": "bag-contents-jozankei",
-          "title": "平日の贅沢を極めました……",
-          "postedDate": "2026-05-17"
-        },
-        {
-          "id": "best-buy-2025-09",
-          "title": "今月も散財しました",
-          "postedDate": "2025-10-06"
-        },
-        {
-          "id": "nothing-headphone",
-          "title": "かっこいい…",
-          "postedDate": "2025-08-31"
-        },
-        {
-          "id": "favorite-earphones-headphones",
-          "title": "イヤホン横取り界隈です",
-          "postedDate": "2025-08-11"
-        }
-      ]
-    },
-    {
       "asin": "B0D2HVYJ8G",
       "name": "HOVERAir X1 Smart",
       "brand": "HOVERAir",
@@ -875,7 +763,7 @@
       "basePrice": 73920,
       "baseLabel": "参考価格",
       "off": 25,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -896,7 +784,7 @@
       "basePrice": 89100,
       "baseLabel": "参考価格",
       "off": 25,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -922,7 +810,7 @@
       "basePrice": 5200,
       "baseLabel": "参考価格",
       "off": 24,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -958,7 +846,7 @@
       "basePrice": 9800,
       "baseLabel": "参考価格",
       "off": 24,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -979,7 +867,7 @@
       "basePrice": 23800,
       "baseLabel": "参考価格",
       "off": 24,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1000,7 +888,7 @@
       "basePrice": 68310,
       "baseLabel": "参考価格",
       "off": 24,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1036,7 +924,7 @@
       "basePrice": 14280,
       "baseLabel": "参考価格",
       "off": 23,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1057,7 +945,7 @@
       "basePrice": 90727,
       "baseLabel": "参考価格",
       "off": 23,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1134,7 +1022,7 @@
       "basePrice": 8990,
       "baseLabel": "参考価格",
       "off": 22,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1160,7 +1048,7 @@
       "basePrice": 2999,
       "baseLabel": "過去価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1182,11 +1070,11 @@
       "category": "カメラ・映像",
       "image": "https://m.media-amazon.com/images/I/61BOQ875wEL._AC_SX679_.jpg",
       "link": "https://www.amazon.co.jp/dp/B0F533MCVH?tag=simplesuna-22",
-      "salePrice": 2597,
+      "salePrice": 2596,
       "basePrice": 3280,
       "baseLabel": "過去価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1207,7 +1095,7 @@
       "basePrice": 4399,
       "baseLabel": "参考価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1233,7 +1121,7 @@
       "basePrice": 13998,
       "baseLabel": "参考価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1264,7 +1152,7 @@
       "basePrice": 13999,
       "baseLabel": "過去価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1316,7 +1204,7 @@
       "basePrice": 79860,
       "baseLabel": "参考価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1337,7 +1225,7 @@
       "basePrice": 99800,
       "baseLabel": "参考価格",
       "off": 21,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1358,7 +1246,7 @@
       "basePrice": 3999,
       "baseLabel": "過去価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1384,7 +1272,7 @@
       "basePrice": 4200,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1405,7 +1293,7 @@
       "basePrice": 5980,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1461,7 +1349,7 @@
       "basePrice": 6400,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1497,7 +1385,7 @@
       "basePrice": 7480,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1518,7 +1406,7 @@
       "basePrice": 21900,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1539,7 +1427,7 @@
       "basePrice": 27940,
       "baseLabel": "過去価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1560,7 +1448,7 @@
       "basePrice": 27980,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1581,7 +1469,7 @@
       "basePrice": 98800,
       "baseLabel": "参考価格",
       "off": 20,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1602,7 +1490,7 @@
       "basePrice": 17980,
       "baseLabel": "参考価格",
       "off": 17,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1623,7 +1511,7 @@
       "basePrice": 3299,
       "baseLabel": "参考価格",
       "off": 16,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1644,7 +1532,7 @@
       "basePrice": 14999,
       "baseLabel": "参考価格",
       "off": 16,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1665,7 +1553,7 @@
       "basePrice": 95455,
       "baseLabel": "参考価格",
       "off": 16,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1686,7 +1574,7 @@
       "basePrice": 14980,
       "baseLabel": "参考価格",
       "off": 15,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1733,7 +1621,7 @@
       "basePrice": 8600,
       "baseLabel": "過去価格",
       "off": 14,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1759,34 +1647,13 @@
       "basePrice": 9423,
       "baseLabel": "過去価格",
       "off": 14,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
           "id": "belkin-qi2-travel-pad",
           "title": "旅行で活躍間違いなし",
           "postedDate": "2025-02-28"
-        }
-      ]
-    },
-    {
-      "asin": "B0H3C1WB2C",
-      "name": "MATECH MagOn 5000mAh Qi2 モバイルバッテリー",
-      "brand": "MATECH",
-      "category": "スマホ・タブレット",
-      "image": "https://m.media-amazon.com/images/I/71omWqsoTwL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0H3C1WB2C?tag=simplesuna-22",
-      "salePrice": 6071,
-      "basePrice": 6990,
-      "baseLabel": "参考価格",
-      "off": 13,
-      "badge": "ブラックフライデープライムセール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "best-buy-no15-no11",
-          "title": "鬼滅観たすぎる病かも…",
-          "postedDate": "2025-07-30"
         }
       ]
     },
@@ -1801,13 +1668,34 @@
       "basePrice": 44800,
       "baseLabel": "参考価格",
       "off": 12,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
           "id": "sleepy-tofu-inari",
           "title": "詳しい機能性&レビューはココに↓",
           "postedDate": "2025-01-12"
+        }
+      ]
+    },
+    {
+      "asin": "B0DQY57Z2H",
+      "name": "EastForce エイリアンチェアPro2.0（アッシュホワイト）",
+      "brand": "EastForce",
+      "category": "PC・周辺機器",
+      "image": "https://m.media-amazon.com/images/I/71TnIADVdmL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0DQY57Z2H?tag=simplesuna-22",
+      "salePrice": 34748,
+      "basePrice": 38999,
+      "baseLabel": "参考価格",
+      "off": 11,
+      "badge": "ブラックフライデーセール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "eastforce-alien-chair-pro2",
+          "title": "3万円台で、ここまで付いてるのずるい",
+          "postedDate": "2026-11-29"
         }
       ]
     },
@@ -1864,7 +1752,7 @@
       "basePrice": 25500,
       "baseLabel": "過去価格",
       "off": 10,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": true,
       "posts": [
         {
@@ -1906,7 +1794,7 @@
       "basePrice": 36850,
       "baseLabel": "参考価格",
       "off": 10,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1927,7 +1815,7 @@
       "basePrice": 44000,
       "baseLabel": "参考価格",
       "off": 10,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1958,7 +1846,7 @@
       "basePrice": 54200,
       "baseLabel": "過去価格",
       "off": 9,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
@@ -1989,7 +1877,7 @@
       "basePrice": 48685,
       "baseLabel": "過去価格",
       "off": 8,
-      "badge": "ブラックフライデー先行セール",
+      "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
         {
