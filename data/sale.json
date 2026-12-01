@@ -21,19 +21,19 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "items": [
     {
-      "asin": "B0D5D4HLWW",
-      "name": "Belkin Qi2 3in1 ワイヤレス充電スタンド（ブラック）",
-      "brand": "Belkin",
-      "category": "PC・周辺機器",
-      "image": "https://m.media-amazon.com/images/I/51bujqYY2KL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0D5D4HLWW?tag=simplesuna-22",
-      "salePrice": 7572,
-      "basePrice": 27870,
+      "asin": "B0CP7XGGQB",
+      "name": "HUAWEI FreeClip（ブラック）",
+      "brand": "HUAWEI",
+      "category": "オーディオ",
+      "image": "https://m.media-amazon.com/images/I/71pi+NGaXFL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0CP7XGGQB?tag=simplesuna-22",
+      "salePrice": 11443,
+      "basePrice": 27800,
       "baseLabel": "参考価格",
-      "off": 73,
+      "off": 59,
       "badge": "ブラックフライデーセール",
       "pr": false,
       "posts": [
@@ -43,9 +43,24 @@
           "postedDate": "2026-11-27"
         },
         {
-          "id": "desk-tour-08tatami-2026",
-          "title": "0.8畳を侮るなかれ",
-          "postedDate": "2026-11-09"
+          "id": "stylish-headphones-earphones-9",
+          "title": "ヘッドホン、音だけで選ぶのはもったいない？",
+          "postedDate": "2026-11-20"
+        },
+        {
+          "id": "bag-contents-jozankei",
+          "title": "平日の贅沢を極めました……",
+          "postedDate": "2026-05-17"
+        },
+        {
+          "id": "bag-contents-no-holiday",
+          "title": "休日という概念はないけど……",
+          "postedDate": "2026-05-14"
+        },
+        {
+          "id": "best-buy-2024-top7",
+          "title": "2024年神7はコイツらだっ",
+          "postedDate": "2024-12-31"
         }
       ]
     },
@@ -260,47 +275,6 @@
           "id": "soundcore-aerofit2",
           "title": "Ankerのイヤホンが優勝だった",
           "postedDate": "2024-11-15"
-        }
-      ]
-    },
-    {
-      "asin": "B0DBJ2CRV4",
-      "name": "Nothing Ear (open)",
-      "brand": "Nothing",
-      "category": "オーディオ",
-      "image": "https://m.media-amazon.com/images/I/61Mry0RknOL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0DBJ2CRV4?tag=simplesuna-22",
-      "salePrice": 12800,
-      "basePrice": 19800,
-      "baseLabel": "参考価格",
-      "off": 35,
-      "badge": "ブラックフライデーセール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "stylish-headphones-earphones-9",
-          "title": "ヘッドホン、音だけで選ぶのはもったいない？",
-          "postedDate": "2026-11-20"
-        },
-        {
-          "id": "nothing-prime-day-2026",
-          "title": "Nothing最高！",
-          "postedDate": "2026-07-09"
-        },
-        {
-          "id": "bag-contents-pokemon-kogei",
-          "title": "ポケモンって最高だよね！",
-          "postedDate": "2026-05-21"
-        },
-        {
-          "id": "bag-contents-holiday",
-          "title": "休日のカバンの中身",
-          "postedDate": "2026-05-12"
-        },
-        {
-          "id": "nothing-ear-open",
-          "title": "おしゃれなスケルトン開放型イヤホン",
-          "postedDate": "2024-10-08"
         }
       ]
     },
@@ -774,32 +748,6 @@
       ]
     },
     {
-      "asin": "B0FLYL6DBL",
-      "name": "Ray-Ban Meta",
-      "brand": "Ray-Ban",
-      "category": "ウェアラブル",
-      "image": "https://m.media-amazon.com/images/I/51IK2l2msBL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0FLYL6DBL?tag=simplesuna-22",
-      "salePrice": 66824,
-      "basePrice": 89100,
-      "baseLabel": "参考価格",
-      "off": 25,
-      "badge": "ブラックフライデーセール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "raybanmeta-daily",
-          "title": "カメラを構えない撮影がいっちゃん楽なんよ",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "id": "raybanmeta-bag-contents",
-          "title": "Ray-Ban Meta 最高",
-          "postedDate": "2026-05-29"
-        }
-      ]
-    },
-    {
       "asin": "B0B6HM369H",
       "name": "ProGrade Digital ダブルスロットカードリーダー",
       "brand": "ProGrade Digital",
@@ -1232,6 +1180,27 @@
           "id": "ecovacs-winbot-window-cleaning",
           "title": "今年の大掃除、窓はもうやらない。",
           "postedDate": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "asin": "B0FS1HHJBN",
+      "name": "BenQ TK705STi",
+      "brand": "BenQ",
+      "category": "家電",
+      "image": "https://m.media-amazon.com/images/I/81qa1bMUNyL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0FS1HHJBN?tag=simplesuna-22",
+      "salePrice": 196336,
+      "basePrice": 249000,
+      "baseLabel": "参考価格",
+      "off": 21,
+      "badge": "ブラックフライデーセール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "benq-tk705sti",
+          "title": "BenQ TK705STi 4Kプロジェクター",
+          "postedDate": "2026-11-30"
         }
       ]
     },
@@ -1738,27 +1707,6 @@
           "id": "best-buy-5-2025-02",
           "title": "散財人生",
           "postedDate": "2025-03-02"
-        }
-      ]
-    },
-    {
-      "asin": "B0HKJ9WXXS",
-      "name": "Insta360 Mic（送信機1台＋受信機1台）",
-      "brand": "Insta360",
-      "category": "カメラ・映像",
-      "image": "https://m.media-amazon.com/images/I/61WCD8CvqtL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0HKJ9WXXS?tag=simplesuna-22",
-      "salePrice": 22900,
-      "basePrice": 25500,
-      "baseLabel": "過去価格",
-      "off": 10,
-      "badge": "ブラックフライデーセール",
-      "pr": true,
-      "posts": [
-        {
-          "id": "insta360-mic",
-          "title": "マイク、音だけで選ぶ時代じゃないんよ",
-          "postedDate": "2026-11-27"
         }
       ]
     },
