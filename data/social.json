@@ -3,9 +3,9 @@
     "platform": "Instagram",
     "handle": "@simple_suna",
     "url": "https://www.instagram.com/simple_suna/",
-    "followers": 41390,
+    "followers": 41385,
     "goal": 50000,
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "featured": true,
     "note": "メインで発信中。実数はInstagramの自アカウントのプロフィールデータ（follower_count）から"
   },
@@ -15,7 +15,7 @@
     "url": "https://www.tiktok.com/@simple_suna",
     "followers": 13300,
     "goal": 20000,
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
   },
   {
     "platform": "YouTube",
@@ -23,7 +23,7 @@
     "url": "https://www.youtube.com/@simple_suna",
     "followers": 1320,
     "goal": 10000,
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "unit": "チャンネル登録者"
   },
   {
@@ -32,6 +32,6 @@
     "url": "https://www.threads.com/@simple_suna",
     "followers": 14688,
     "goal": 20000,
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
   }
 ]
