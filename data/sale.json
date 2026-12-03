@@ -21,7 +21,7 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-03",
   "items": [
     {
       "asin": "B0CP7XGGQB",
@@ -305,6 +305,27 @@
       ]
     },
     {
+      "asin": "B0F4JDMFSX",
+      "name": "ELECOM 電動エアダスター 2WAYタイプ（ADWALCC01BK）",
+      "brand": "ELECOM",
+      "category": "その他",
+      "image": "https://m.media-amazon.com/images/I/61FUyCzgtNL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0F4JDMFSX?tag=simplesuna-22",
+      "salePrice": 5580,
+      "basePrice": 8349,
+      "baseLabel": "参考価格",
+      "off": 33,
+      "badge": "ブラックフライデーセール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "best-buy-2026-11",
+          "title": "11月に買ってよかったもの",
+          "postedDate": "2026-12-01"
+        }
+      ]
+    },
+    {
       "asin": "B0DDLCLFFX",
       "name": "DJI Mic Mini",
       "brand": "DJI",
@@ -348,6 +369,32 @@
           "id": "soundcore-liberty5",
           "title": "これ買えば間違いない！",
           "postedDate": "2025-05-22"
+        }
+      ]
+    },
+    {
+      "asin": "B0F66DXSJH",
+      "name": "Hollyland LARK Max 2",
+      "brand": "Hollyland",
+      "category": "カメラ・映像",
+      "image": "https://m.media-amazon.com/images/I/614mIZy82FL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0F66DXSJH?tag=simplesuna-22",
+      "salePrice": 28054,
+      "basePrice": 41800,
+      "baseLabel": "参考価格",
+      "off": 33,
+      "badge": "ブラックフライデープライムセール",
+      "pr": false,
+      "posts": [
+        {
+          "id": "shooting-day-gear",
+          "title": "とある撮影DAY",
+          "postedDate": "2026-05-26"
+        },
+        {
+          "id": "hollyland-lark-max2",
+          "title": "音は全部このマイクで録ってます",
+          "postedDate": "2025-10-06"
         }
       ]
     },
@@ -1491,6 +1538,27 @@
       ]
     },
     {
+      "asin": "B0CWL3V6R8",
+      "name": "Elgato Stream Deck Neo",
+      "brand": "Elgato",
+      "category": "PC・周辺機器",
+      "image": "https://m.media-amazon.com/images/I/51R5PMJFwEL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0CWL3V6R8?tag=simplesuna-22",
+      "salePrice": 11780,
+      "basePrice": 13980,
+      "baseLabel": "過去価格",
+      "off": 16,
+      "badge": "ブラックフライデーセール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "elgato-neo-3items",
+          "title": "Elgato Neoシリーズ3つ",
+          "postedDate": "2024-07-07"
+        }
+      ]
+    },
+    {
       "asin": "B0FHQFBQSM",
       "name": "ESR CryoBoost® 折りたたみ式 3-in-1 マグネット充電ステーション",
       "brand": "ESR",
@@ -1711,6 +1779,27 @@
       ]
     },
     {
+      "asin": "B0HKJ9WXXS",
+      "name": "Insta360 Mic（送信機1台＋受信機1台）",
+      "brand": "Insta360",
+      "category": "カメラ・映像",
+      "image": "https://m.media-amazon.com/images/I/61WCD8CvqtL._AC_SX679_.jpg",
+      "link": "https://www.amazon.co.jp/dp/B0HKJ9WXXS?tag=simplesuna-22",
+      "salePrice": 22900,
+      "basePrice": 25500,
+      "baseLabel": "参考価格",
+      "off": 10,
+      "badge": "ブラックフライデーセール",
+      "pr": true,
+      "posts": [
+        {
+          "id": "insta360-mic",
+          "title": "マイク、音だけで選ぶ時代じゃないんよ",
+          "postedDate": "2026-11-27"
+        }
+      ]
+    },
+    {
       "asin": "B0HKSMH8FD",
       "name": "Nuphy Air75",
       "brand": "Nuphy",
@@ -1811,27 +1900,6 @@
           "id": "insta360-ace-pro2",
           "title": "これで旅行行きたい",
           "postedDate": "2025-01-31"
-        }
-      ]
-    },
-    {
-      "asin": "B0CP7D7QYK",
-      "name": "Western Digital WD Blue 内蔵HDD 8TB（WD80EAAZ-AJP）",
-      "brand": "Western Digital",
-      "category": "PC・周辺機器",
-      "image": "https://m.media-amazon.com/images/I/71GMHO2rHOL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0CP7D7QYK?tag=simplesuna-22",
-      "salePrice": 44990,
-      "basePrice": 48685,
-      "baseLabel": "過去価格",
-      "off": 8,
-      "badge": "ブラックフライデーセール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "desk-tour-08tatami-2026",
-          "title": "0.8畳を侮るなかれ",
-          "postedDate": "2026-11-09"
         }
       ]
     },
