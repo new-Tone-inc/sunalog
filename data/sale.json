@@ -21,49 +21,8 @@
     "url": "https://www.amazon.co.jp/blackfriday?tag=simplesuna-22"
   },
   "footnote": "※ 割引率・参考価格・過去価格は、Amazonの商品ページの表示をそのまま載せています。色やサイズによって価格が違うことがあります。「プライム会員限定」は、Amazonプライム会員だけのセール価格です。「PR」は、提供・プロモーションの投稿だけで紹介したアイテムです。",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "items": [
-    {
-      "asin": "B0CP7XGGQB",
-      "name": "HUAWEI FreeClip（ブラック）",
-      "brand": "HUAWEI",
-      "category": "オーディオ",
-      "image": "https://m.media-amazon.com/images/I/71pi+NGaXFL._AC_SX679_.jpg",
-      "link": "https://www.amazon.co.jp/dp/B0CP7XGGQB?tag=simplesuna-22",
-      "salePrice": 11443,
-      "basePrice": 27800,
-      "baseLabel": "参考価格",
-      "off": 59,
-      "badge": "ブラックフライデーセール",
-      "pr": false,
-      "posts": [
-        {
-          "id": "amazon-black-friday-2026-discount-7",
-          "title": "待って、73%オフはエグい……",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "id": "stylish-headphones-earphones-9",
-          "title": "ヘッドホン、音だけで選ぶのはもったいない？",
-          "postedDate": "2026-11-20"
-        },
-        {
-          "id": "bag-contents-jozankei",
-          "title": "平日の贅沢を極めました……",
-          "postedDate": "2026-05-17"
-        },
-        {
-          "id": "bag-contents-no-holiday",
-          "title": "休日という概念はないけど……",
-          "postedDate": "2026-05-14"
-        },
-        {
-          "id": "best-buy-2024-top7",
-          "title": "2024年神7はコイツらだっ",
-          "postedDate": "2024-12-31"
-        }
-      ]
-    },
     {
       "asin": "B0GVDKNGQB",
       "name": "ECOVACS WINBOT mini 2",
@@ -1523,7 +1482,7 @@
       "category": "ウェアラブル",
       "image": "https://m.media-amazon.com/images/I/61HX0PU4KaL._AC_SX679_.jpg",
       "link": "https://www.amazon.co.jp/dp/B0HKQZ2LZ3?tag=simplesuna-22",
-      "salePrice": 2776,
+      "salePrice": 2775,
       "basePrice": 3299,
       "baseLabel": "参考価格",
       "off": 16,
