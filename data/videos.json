@@ -1,5 +1,53 @@
 [
   {
+    "id": "power-mac-g5-diy-cabinet",
+    "title": "6,600円のジャンク品DIY？",
+    "status": "posted",
+    "postedDate": "2026-12-05",
+    "dateSource": "instagram",
+    "instagramUrl": "https://www.instagram.com/reel/DgkRyS5hl1D/",
+    "youtubeUrl": null,
+    "cover": "power-mac-g5-diy-cabinet.jpg",
+    "hook": "6,600円のジャンク品DIY？",
+    "caption": "6,600円のジャンク品DIY？\n\n見た目はMac Proのまま、中は全部収納に変身！\nトタンボックスがシンデレラフィットで嬉しい🥹✨️\n\n【作り方】\n① ジャンクのMac Proを買う（僕は6,600円）\n② 横のレバーを引いて、側面の板を開ける\n③ 中のパーツを取り出す\n④ 掃除して、トタンボックスを入れる\n⑤ デスク下に置いたら完成\n\n※分かりやすくMac Proと言ってますが、正しくはPower Mac G5\n※分解は電源を抜いて、自己責任でね\n\nシンプルで機能的なガジェットを紹介してます！\nフォローで次もチェックしてね！\n\nしたっけね〜👋\n\n#MacPro #DIY #デスク周り #ガジェット #ガジェット好き",
+    "hashtags": [
+      "#MacPro",
+      "#DIY",
+      "#デスク周り",
+      "#ガジェット",
+      "#ガジェット好き"
+    ],
+    "category": "PC・周辺機器",
+    "pr": false,
+    "items": [
+      {
+        "name": "Apple Power Mac G5（ジャンク品）",
+        "brand": "Apple",
+        "price": "6,600円（ジャンク品の購入価格）",
+        "note": "動画では分かりやすく「Mac Pro」と呼んでいるが、正しくはPower Mac G5。中のパーツを取り出して収納にした。販売終了のためリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": null
+        },
+        "officialUrl": null
+      },
+      {
+        "name": "トタンボックス",
+        "brand": null,
+        "price": null,
+        "note": "Power Mac G5の中に入れた収納ボックス。メーカー・サイズは本文に記載がないためリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": null
+        },
+        "officialUrl": null
+      }
+    ],
+    "itemsSource": "手動で追加（2026-12-06・すなお依頼）"
+  },
+  {
     "id": "casio-ring-watch-fitbit-air",
     "title": "時計は指でいいじゃないか",
     "status": "posted",
