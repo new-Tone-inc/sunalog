@@ -1,5 +1,43 @@
 [
   {
+    "id": "mac-mini-m5-pro-ai",
+    "title": "Mac mini買いました",
+    "status": "posted",
+    "postedDate": "2026-12-15",
+    "dateSource": "instagram",
+    "instagramUrl": "https://www.instagram.com/reel/Dg9_dxjBUGM/",
+    "youtubeUrl": null,
+    "cover": "mac-mini-m5-pro-ai.jpg",
+    "hook": "Mac mini買いました🫡",
+    "caption": "Mac mini買いました🫡\n\nきっかけは、MacBook Proの限界。\nAIに編集させながら自分も編集してたら、メモリ24GBじゃ全然足りなくなりました。\n\nということで、会社のAI母艦として購入。\nここからさらに面白くなるぞ…🥹\n\n【スペック】\nApple Mac mini\nチップ：M5 Pro（18コアCPU・20コアGPU）\nメモリ：64GB\nストレージ：512GB\nサイズ：12.7cm四方・高さ5.0cm／重さ0.73kg\n価格：515,800円（税込・Apple Storeの価格）\n※価格は2026年12月15日時点。画面・キーボード・マウスは別\n\nしたっけね〜👋\n\n#Macmini #Apple #AI活用 #ガジェット #ガジェット好き",
+    "hashtags": [
+      "#Macmini",
+      "#Apple",
+      "#AI活用",
+      "#ガジェット",
+      "#ガジェット好き"
+    ],
+    "category": "PC・周辺機器",
+    "pr": false,
+    "items": [
+      {
+        "name": "Apple Mac mini（M5 Pro・64GB・512GB）",
+        "brand": "Apple",
+        "price": "515,800円（税込・Apple Storeの価格・2026年12月15日時点）",
+        "officialUrl": "https://www.apple.com/jp/mac-mini/",
+        "note": "M5 Pro（18コアCPU・20コアGPU）。画面・キーボード・マウスは別。この構成はAmazonでは確かめられずリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": "https://www.apple.com/jp/mac-mini/"
+        },
+        "image": "https://www.apple.com/v/mac-mini/ab/images/meta/mac-mini__dvce2jrm11w2_og.jpg?202611191627",
+        "imageSource": "official"
+      }
+    ],
+    "itemsSource": "自動更新（2026-12-15）"
+  },
+  {
     "id": "christmas-gadgets-7-2026",
     "title": "クリスマスにおすすめなガジェット7選",
     "status": "posted",
