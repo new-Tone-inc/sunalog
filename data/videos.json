@@ -1,5 +1,65 @@
 [
   {
+    "id": "recent-buys-3-2026-12",
+    "title": "最近買ってよかったモノ3選",
+    "status": "posted",
+    "postedDate": "2026-12-21",
+    "dateSource": "instagram",
+    "instagramUrl": "https://www.instagram.com/reel/DhNcCZSBQjW/",
+    "youtubeUrl": null,
+    "cover": "recent-buys-3-2026-12.jpg",
+    "hook": "プロテイン、もう振らなくていい？",
+    "caption": "プロテイン、もう振らなくていい？\n\n【最近買ってよかったモノ3選】\n①VOLTRX 電動シェーカー\n@voltrxofficial\n②指輪型キーボード（ストレス解消グッズ）\n③Power Mac G5を改造したDIYキャビネット\n\nPower Mac G5の活用方法って、意外と無限大だよね？\nいい活用方法あったら、ぜひコメントで教えてね！\n\n0.8畳の書斎から、毎日生産性を求めたアイテムを発信中。\n近々、年間ベストバイも上げるので、ぜひフォローしてね！\n\nしたっけね〜👋\n\n#買ってよかったもの #VOLTRX #PowerMacG5 #ガジェット #ガジェット好き",
+    "hashtags": [
+      "#買ってよかったもの",
+      "#VOLTRX",
+      "#PowerMacG5",
+      "#ガジェット",
+      "#ガジェット好き"
+    ],
+    "category": "その他",
+    "pr": false,
+    "items": [
+      {
+        "name": "VOLTRX 電動シェーカー",
+        "brand": "VOLTRX",
+        "note": "本文に型番の記載がないためリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": null
+        },
+        "price": null,
+        "officialUrl": null
+      },
+      {
+        "name": "指輪型キーボード（ストレス解消グッズ）",
+        "brand": null,
+        "note": "本文にメーカー・製品名の記載がないためリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": null
+        },
+        "price": null,
+        "officialUrl": null
+      },
+      {
+        "name": "Apple Power Mac G5（ジャンク品）",
+        "brand": "Apple",
+        "note": "Power Mac G5を改造したDIYキャビネット。販売終了のためリンクなし",
+        "links": {
+          "amazon": null,
+          "rakuten": null,
+          "official": null
+        },
+        "price": null,
+        "officialUrl": null
+      }
+    ],
+    "itemsSource": "自動更新（2026-12-21）"
+  },
+  {
     "id": "gadget-anime-5",
     "title": "ガジェット好きにおすすめのアニメ5選",
     "status": "hidden",
